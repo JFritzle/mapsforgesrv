@@ -222,3 +222,6 @@ Raise version to 0.31.0.0 (JFritzle)
 MapsforgeTaskConfig and MapsforgeTaskHandler:
 New external zipped theme files support
 Renamed task property "neighbour-labels" to more convenient "neighbor-labels"
+
+0.x.y.z
+gradle 9.9.4
